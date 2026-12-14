@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=איפוס המשיב (מהיר)
+Comment=מאפס את מכסת השאלות היומית של המשיב בלי לאבד הגדרות
+Exec=@SCRIPTS@/hameshiv-reset-fast.sh
+Icon=@ICON@
+Terminal=false
+Categories=Utility;
+Keywords=hameshiv;otzaria;המשיב;אוצריא;
